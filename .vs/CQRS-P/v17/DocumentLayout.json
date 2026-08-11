@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\cqrs\\commands\\createuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\cqrs\\commands\\createuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\cqrs\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\cqrs\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\cqrs\\queries\\getuserbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\cqrs\\queries\\getuserbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\cqrs\\queries\\getuserbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\cqrs\\queries\\getuserbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|c:\\users\\waseem.ahmad\\onedrive - protiviti member firm\\desktop\\test\\cqrs\\cqrs-p\\cqrs-p\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347B5A35-8554-4C00-B63F-89B048D2ECD1}|CQRS-P\\CQRS-P.csproj|solutionrelative:cqrs-p\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetUserByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Queries\\GetUserByIdHandler.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\CQRS\\Queries\\GetUserByIdHandler.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Queries\\GetUserByIdHandler.cs",
+              "RelativeToolTip": "CQRS-P\\CQRS\\Queries\\GetUserByIdHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T08:00:41.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Program.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\Program.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Program.cs",
+              "RelativeToolTip": "CQRS-P\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:54:45.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CQRS-P\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:54:02.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetUserByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Queries\\GetUserByIdQuery.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\CQRS\\Queries\\GetUserByIdQuery.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Queries\\GetUserByIdQuery.cs",
+              "RelativeToolTip": "CQRS-P\\CQRS\\Queries\\GetUserByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:53:00.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Commands\\CreateUserHandler.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\CQRS\\Commands\\CreateUserHandler.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Commands\\CreateUserHandler.cs",
+              "RelativeToolTip": "CQRS-P\\CQRS\\Commands\\CreateUserHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:51:43.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\CQRS\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\CQRS\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "CQRS-P\\CQRS\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:48:56.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CQRS-P\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:46:54.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Models\\UserDTO.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\Models\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Models\\UserDTO.cs",
+              "RelativeToolTip": "CQRS-P\\Models\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:45:44.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CQRS-P\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\waseem.ahmad\\OneDrive - Protiviti Member Firm\\Desktop\\Test\\CQRS\\CQRS-P\\CQRS-P\\Models\\User.cs",
+              "RelativeToolTip": "CQRS-P\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T07:45:29.405Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
